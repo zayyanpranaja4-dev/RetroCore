@@ -20,7 +20,7 @@ QEMU, resolution settings, disk swapping and save states.
 
 ## Build
 
-Open **Actions → Build APK → Run workflow**, then download the **RetroCore** artifact. The source is stored in `RetroCore-bagian1.zip` and is extracted by the workflow.
+Open **Actions → Build APK → Run workflow**, then download the **RetroCore** artifact. The source is stored in `RetroCore-part1.zip` and is extracted by the workflow.
 
 ## Booting
 
