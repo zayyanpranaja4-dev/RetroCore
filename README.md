@@ -1,36 +1,64 @@
 # RetroCore
 
-**Power Up the Past.**
+**Yesterday, Rebooted.**
 
 RetroCore is an Android app for running classic DOS and early Windows, without root.
 
-> **Status: alpha.** The DOSBox Pure engine is experimental.
+> **Status: alpha (1.0.0-alpha.9.1).** The DOSBox Pure engine is experimental.
 
 ## Features
 
-- Virtual machine library with 19 DOS and Windows profiles
-- DOSBox Pure engine with a touchpad-style mouse and on-screen keys
-- ZIP, floppy, ISO and disk import
-- Duplicate, export and import of machines
-- Themes and multiple languages
+- Home screen with machine cards, search and a quick "New machine" button
+- DOSBox Pure engine in landscape, with arrow keys and on-screen keyboard
+- Touchpad-style mouse: tap to click, two-finger tap for right click, long press to drag
+- Windows version detected from ZIP files (best guess)
+- Display modes: 4:3, Full and Pixel
+- Duplicate, export and import machines (`.rcvm`)
+- Auto, light and dark modes, color themes and multiple languages
 
-## Not yet
+## Supported files
 
-QEMU, resolution settings, disk swapping and save states.
+| Format | Typical use |
+|---|---|
+| `.zip`, `.dosz` | DOS programs, Windows folders or setup files |
+| `.iso`, `.chd` | CD images |
+| `.img`, `.ima` | Floppy images |
+| `.vhd` | Hard disk images |
+| `.exe` | Single DOS programs |
 
-## Build
+`.7z` is not supported; extract it first.
 
-Open **Actions → Build APK → Run workflow**, then download the **RetroCore** artifact. The source is stored in `RetroCore-part1.zip` and is extracted by the workflow.
+## Quick start
 
-## Booting
+- **DOS:** create a machine, press **Start**, then choose *Go to Command Line*.
+- **Windows:** add one ZIP containing an installed Windows folder (`WIN.COM`) or the setup files (`SETUP.EXE`). Extract `.img` disks before zipping.
 
-- **DOS:** press Start, then *Go to Command Line*.
-- **Windows 3.x (untested):** put all setup files into one ZIP, import it with *ZIP*, press Start and run `SETUP.EXE`.
+## Known limitations
+
+- The mouse may not work in early Windows, especially 1.x
+- Some Windows programs may show "Cannot run"
+- No Linux, Windows XP or QEMU yet
+- No disk swapping or save states
+
+## Requirements
+
+Android 8.0 or newer, ARM64 devices only.
+
+## Building
+
+The source is stored in `RetroCore-part1.zip` and extracted by the workflow.
+
+1. Open **Actions → Build APK → Run workflow**.
+2. Download the **RetroCore** artifact.
+
+Signed updates use the `SIGNING_KEY` and `SIGNING_PASSWORD` repository secrets.
+
+## Legal
 
 No Windows or DOS files are included. Use media you legally own.
 
 ## Credits and license
 
-Created by [Yanzz](https://github.com/zayyanpranaja4-dev), with help from Claude (Anthropic) since Alpha 1.
+Created by **Yanzz** ([GitHub](https://github.com/zayyanpranaja4-dev), [TikTok](https://www.tiktok.com/@yanxz221)), with help from Claude (Anthropic) since Alpha 1.
 
 Emulation by [DOSBox Pure](https://github.com/schellingb/dosbox-pure), licensed under GPL-2.0.
