@@ -4,11 +4,13 @@
 
 RetroCore is an Android app for running classic DOS and early Windows, without root.
 
-> **Status: alpha (1.0.0-alpha.9.1).** The DOSBox Pure engine is experimental.
+> **Status: alpha (1.0.0-alpha.9.2).** The DOSBox Pure engine is experimental.
 
 ## Features
 
-- Orbit home: each machine is a ringed planet showing its last screen
+- Orbit home: each machine is a ringed planet, with its last screen wrapped around it in 3D
+- Installed Windows in a ZIP boots automatically
+- Movable emulator toolbars
 - Save and resume a running machine
 - Disk images inside a ZIP are unpacked automatically
 - Choose the system yourself when detection is wrong
@@ -38,7 +40,7 @@ RetroCore is an Android app for running classic DOS and early Windows, without r
 
 ## Known limitations
 
-- The mouse may not work in early Windows, especially 1.x
+- The mouse does not work in Windows 1.x: the engine has no serial mouse
 - Some Windows programs may show "Cannot run"
 - No Linux, Windows XP or QEMU yet
 - No disk swapping
