@@ -2,30 +2,38 @@
 
 **Old Machines, New Pocket.**
 
-RetroCore is an Android app for running classic DOS and early Windows, without root.
+RetroCore is an Android app for running classic DOS and early Windows on your phone, without root.
 
-> **Status: alpha (1.0.0-alpha.9.2).** The DOSBox Pure engine is experimental.
+> **Status: alpha (1.0.0-alpha.9.3).** The DOSBox Pure engine is experimental.
 
 ## Features
 
-- Orbit home: each machine is a ringed planet, with its last screen wrapped around it in 3D
-- Installed Windows in a ZIP boots automatically
-- Movable emulator toolbars
-- Save and resume a running machine
-- Disk images inside a ZIP are unpacked automatically
-- Choose the system yourself when detection is wrong
-- DOSBox Pure engine in landscape, with arrow keys and on-screen keyboard
+**Home**
+- Each machine is a ringed planet, with its last screen wrapped around it in 3D
+- Drag the planet in any direction, tap it for a 3D bounce, swipe beside it to switch machines
+- Starfield background with drifting solar system planets
+- Search, and animated action sheets for adding and managing machines
+
+**Emulator**
+- Landscape view with 4:3, Full and Pixel display modes
 - Touchpad-style mouse: tap to click, two-finger tap for right click, long press to drag
-- Windows version detected from ZIP files (best guess)
-- Display modes: 4:3, Full and Pixel
+- Arrow keys, Esc, Enter and the on-screen keyboard on movable toolbars
+- Save and resume a running machine
+
+**Machines and files**
+- Windows version detected from the files (best guess), with a manual override
+- Floppy images inside a ZIP are unpacked automatically
+- An installed Windows boots automatically
 - Duplicate, export and import machines (`.rcvm`)
+
+**Personalisation**
 - Auto, light and dark modes, color themes and multiple languages
 
 ## Supported files
 
 | Format | Typical use |
 |---|---|
-| `.zip`, `.dosz` | DOS programs, Windows folders or setup files |
+| `.zip`, `.dosz` | DOS programs, Windows folders, setup files or floppy images |
 | `.iso`, `.chd` | CD images |
 | `.img`, `.ima` | Floppy images |
 | `.vhd` | Hard disk images |
@@ -35,19 +43,22 @@ RetroCore is an Android app for running classic DOS and early Windows, without r
 
 ## Quick start
 
-- **DOS:** create a machine, press **Start**, then choose *Go to Command Line*.
-- **Windows:** add one ZIP containing an installed Windows folder (`WIN.COM`) or the setup files (`SETUP.EXE`). Extract `.img` disks before zipping.
+1. Tap **+** and choose **New machine**.
+2. Tap **Add file** and pick your ZIP.
+3. Tap **Start**.
+
+To try DOS without any file, tap **+** and choose **Try DOS**.
 
 ## Known limitations
 
 - The mouse does not work in Windows 1.x: the engine has no serial mouse
 - Some Windows programs may show "Cannot run"
-- No Linux, Windows XP or QEMU yet
-- No disk swapping
+- Unpacking disk images resets that machine's saved changes
+- No QEMU, Linux, Windows XP or disk swapping yet
 
 ## Requirements
 
-Android 8.0 or newer, ARM64 devices only.
+Android 8.0 or newer, ARM64 only. The 3D planet needs Android 13 or newer.
 
 ## Building
 
